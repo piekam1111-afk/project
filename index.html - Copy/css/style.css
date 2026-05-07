@@ -1,0 +1,109 @@
+* {
+
+	box-sizing: border-box;
+}
+
+.square {
+
+	width: 800px;
+	height: 800px;
+	background-color: #ffe6fb;
+	margin: auto;
+	border-radius: 800px;
+	padding-top: 50px;
+}
+
+
+.square2 {
+
+	width: 700px;
+	height: 700px;
+	background-color: #ffd1f8;
+	margin: auto;
+	padding-top: 50px;
+	border-radius: 700px;
+}
+
+.square3 {
+
+	width: 600px;
+	height: 600px;
+	background-color: #ffb8f3;
+	margin-left: 50px;
+	padding-top: 50px;
+	border-radius: 600px;
+
+}
+
+
+.square4 {
+
+	width: 500px;
+	height: 500px;
+	background-color: #ff9eef;
+	margin-left: 50px;
+	padding-top: 50px;
+	border-radius: 500px;
+
+}
+
+.square5 {
+
+	width: 400px;
+	height: 400px;
+	background-color: #ff82ea;
+	margin-left: 50px;
+	padding-top: 50px;
+	border-radius: 400px;
+
+}
+
+.square6 {
+
+	width: 300px;
+	height: 300px;
+	background-color: #ff63e5;
+	margin-left: 50px;
+	padding-top: 50px;
+	border-radius: 300px;
+
+}
+
+.square7 {
+
+	width: 200px;
+	height: 200px;
+	background-color: #ff24da;
+	margin-left: 50px;
+	padding-top: 50px;
+	border-radius: 200px;
+
+}
+
+
+.square8 {
+
+	width: 100px;
+	height: 100px;
+	background-color: #e000b8;
+	margin-left: 50px;
+	padding-top: 25px;
+	border-radius: 100px;
+
+}
+
+
+.square9 {
+
+	width: 50px;
+	height: 50px;
+	background-color: #b0008f;
+	margin-left: 25px;
+	border-radius: 50px;
+
+}
+
+.square9:hover {
+
+	background-color: #d84fc0;
+}
